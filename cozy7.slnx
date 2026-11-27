@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cozy7/cozy7.vcxproj" Id="c423334a-2bd0-4df0-b329-a0fb78bdc43a" />
+</Solution>
